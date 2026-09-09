@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmad Zaid — Full-Stack Developer &amp; Security Enthusiast</title>
+<meta name="description" content="Ahmad Zaid is a developer building modern web applications with a security-minded approach.">
+<meta name="theme-color" content="#05060A">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ahmad Zaid — Full-Stack Developer & Security Enthusiast">
+<meta property="og:description" content="Ahmad Zaid is a developer building modern web applications with a security-minded approach.">
+<meta property="og:image" content="assets/images/og-cover.jpg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ahmad Zaid — Full-Stack Developer & Security Enthusiast">
+<meta name="twitter:description" content="Ahmad Zaid is a developer building modern web applications with a security-minded approach.">
+
+<link rel="canonical" href="https://ahmadzaid.dev/">
+<link rel="icon" href="favicon/favicon.ico">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-inner">
+    <div class="preloader-label">INITIALIZING AHMAD.ZAID<span class="dots"></span></div>
+    <div class="preloader-bar"><div class="preloader-fill" id="preloaderFill"></div></div>
+    <div class="preloader-status" id="preloaderStatus">LOADING ASSETS...</div>
+  </div>
+</div>
+
+<!-- ============ CUSTOM CURSOR (desktop only, injected/controlled via JS) ============ -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ============ BACKGROUND SYSTEM ============ -->
+<div class="bg-system" aria-hidden="true">
+  <div class="bg-base"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow-cyan"></div>
+  <div class="bg-glow bg-glow-violet"></div>
+  <div class="bg-noise"></div>
+  <div class="bg-scanlines"></div>
+</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-mark">AZ</span>
+      <span class="nav-logo-name">AHMAD ZAID</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#home" data-nav="home" class="active">01 <span>HOME</span></a>
+      <a href="#about" data-nav="about">02 <span>ABOUT</span></a>
+      <a href="#projects" data-nav="projects">03 <span>PROJECTS</span></a>
+      <a href="#skills" data-nav="skills">04 <span>SKILLS</span></a>
+      <a href="#journey" data-nav="journey">05 <span>JOURNEY</span></a>
+      <a href="#security" data-nav="security">06 <span>SECURITY</span></a>
+      <a href="#contact" data-nav="contact">07 <span>CONTACT</span></a>
+    </nav>
+
+    <div class="nav-social">
+      <a href="https://github.com/AhmadZaid20187" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+      <a href="https://linkedin.com/in/zaid20187" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav aria-label="Mobile">
+      <a href="#home" data-nav-mobile="home">01 / HOME</a>
+      <a href="#about" data-nav-mobile="about">02 / ABOUT</a>
+      <a href="#projects" data-nav-mobile="projects">03 / PROJECTS</a>
+      <a href="#skills" data-nav-mobile="skills">04 / SKILLS</a>
+      <a href="#journey" data-nav-mobile="journey">05 / JOURNEY</a>
+      <a href="#security" data-nav-mobile="security">06 / SECURITY</a>
+      <a href="#contact" data-nav-mobile="contact">07 / CONTACT</a>
+    </nav>
+    <div class="mobile-social">
+      <a href="https://github.com/AhmadZaid20187" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/zaid20187" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:ahmadzaid@example.com">Email</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ 01 HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <p class="reveal reveal-1 hero-tag">SYSTEM ONLINE — // PORTFOLIO NODE 01</p>
+
+        <h1 class="hero-title">
+          <span class="reveal reveal-2 hero-hello">HELLO, I'M</span>
+          <span class="reveal reveal-3 hero-name hero-name-white">AHMAD</span>
+          <span class="reveal reveal-4 hero-name hero-name-accent" data-glitch="ZAID">ZAID</span>
+        </h1>
+
+        <p class="reveal reveal-5 hero-role">FULL-STACK DEVELOPER <span class="amp">&amp;</span> SECURITY ENTHUSIAST</p>
+
+        <p class="reveal reveal-6 hero-desc">I build modern web applications with a security-minded approach. Currently focused on strengthening my JavaScript, React, Next.js and backend development skills while rebuilding my cybersecurity foundation.</p>
+
+        <div class="reveal reveal-7 hero-actions">
+          <a href="#projects" class="btn btn-primary" data-cursor="hover"><span class="btn-txt" data-default="VIEW PROJECTS" data-hover="LOADING WORK →">VIEW PROJECTS</span></a>
+          <a href="#contact" class="btn btn-ghost" data-cursor="hover"><span class="btn-txt" data-default="CONTACT ME" data-hover="OPEN CHANNEL →">CONTACT ME</span></a>
+        </div>
+
+        <div class="reveal reveal-8 hero-social">
+          <a href="https://github.com/AhmadZaid20187" target="_blank" rel="noopener" data-cursor="hover">GitHub</a>
+          <a href="https://linkedin.com/in/zaid20187" target="_blank" rel="noopener" data-cursor="hover">LinkedIn</a>
+          <a href="mailto:ahmadzaid@example.com" data-cursor="hover">Email</a>
+        </div>
+      </div>
+
+      <div class="hero-right reveal reveal-9">
+        <div class="dev-node">
+          <div class="dev-node-head">
+            <span class="dev-node-id">AHMAD.ZAID / DEV.NODE</span>
+            <span class="dev-node-status"><i class="pulse-dot"></i>ONLINE</span>
+          </div>
+          <pre class="dev-node-code"><code><span class="tk-key">const</span> developer = {
+  focus: <span class="tk-str">"full-stack"</span>,
+  stack: [<span class="tk-str">"JS"</span>, <span class="tk-str">"React"</span>, <span class="tk-str">"Next.js"</span>],
+  security: <span class="tk-bool">true</span>,
+  status: <span class="tk-str">"building"</span>
+}<span class="tk-cursor">_</span></code></pre>
+          <div class="dev-node-foot">
+            <div class="dev-metric"><span class="dev-metric-label">NETWORK</span><span class="dev-metric-val ok">STABLE</span></div>
+            <div class="dev-metric"><span class="dev-metric-label">DATABASE</span><span class="dev-metric-val ok">CONNECTED</span></div>
+            <div class="dev-metric"><span class="dev-metric-label">SECURITY</span><span class="dev-metric-val warn">MONITORING</span></div>
+          </div>
+        </div>
+        <div class="dev-node-satellite s1">NODE_04</div>
+        <div class="dev-node-satellite s2">SEC_LAYER</div>
+        <svg class="dev-node-lines" viewBox="0 0 400 400" aria-hidden="true">
+          <line x1="40" y1="60" x2="150" y2="120" />
+          <line x1="360" y1="90" x2="260" y2="140" />
+          <line x1="50" y1="340" x2="150" y2="280" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="hero-scroll-cue">
+      <span>SCROLL</span>
+      <div class="scroll-line"><div class="scroll-line-fill"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ 02 ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="section-divider">
+      <span class="section-num">02 / ABOUT</span>
+      <span class="section-line"></span>
+      <span class="section-status">IDENTITY VERIFIED</span>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-portrait reveal-on-scroll">
+        <div class="portrait-frame">
+          <div class="portrait-mark">AZ</div>
+          <div class="portrait-scan"></div>
+          <span class="portrait-corner tl"></span>
+          <span class="portrait-corner tr"></span>
+          <span class="portrait-corner bl"></span>
+          <span class="portrait-corner br"></span>
+        </div>
+        <div class="portrait-id">
+          <span class="portrait-id-tag">[ IDENTITY VERIFIED ]</span>
+          <span class="portrait-id-name">AHMAD ZAID</span>
+          <span class="portrait-id-role">DEVELOPER — SECURITY ENTHUSIAST</span>
+        </div>
+      </div>
+
+      <div class="about-body reveal-on-scroll">
+        <h2 class="about-heading">THE<br><span class="text-accent">OPERATOR</span></h2>
+        <p class="about-text">I'm Ahmad Zaid, a developer who enjoys turning ideas into real-world applications. My journey started with cybersecurity and gradually expanded into web development.</p>
+        <p class="about-text">Today, I'm focused on becoming a strong full-stack developer while continuing to build on my foundation in networking, Linux and web security.</p>
+
+        <div class="about-profile">
+          <div class="about-profile-col">
+            <span class="about-profile-label">CURRENT FOCUS</span>
+            <ul>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Backend</li>
+            </ul>
+          </div>
+          <div class="about-profile-col">
+            <span class="about-profile-label">BACKGROUND</span>
+            <ul>
+              <li>Networking</li>
+              <li>Linux</li>
+              <li>Web Security</li>
+              <li>Security Labs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 PROJECTS ============ -->
+  <section class="section" id="projects">
+    <div class="section-divider">
+      <span class="section-num">03 / PROJECTS</span>
+      <span class="section-line"></span>
+      <span class="section-status">3 BUILDS LOGGED</span>
+    </div>
+
+    <div class="section-head reveal-on-scroll">
+      <h2 class="section-heading">SELECTED<br><span class="text-accent">WORK</span></h2>
+      <p class="section-sub">Things I've built while learning, experimenting and improving.</p>
+    </div>
+
+    <div id="projectsList" class="projects-list"><!-- injected by script.js --></div>
+  </section>
+
+  <!-- ============ 04 SKILLS / ARSENAL ============ -->
+  <section class="section" id="skills">
+    <div class="section-divider">
+      <span class="section-num">04 / SKILLS</span>
+      <span class="section-line"></span>
+      <span class="section-status">SYSTEM LOADOUT</span>
+    </div>
+
+    <div class="section-head reveal-on-scroll">
+      <h2 class="section-heading">THE<br><span class="text-accent">ARSENAL</span></h2>
+      <p class="section-sub">Technologies I actively use, and the ones I'm currently upgrading.</p>
+    </div>
+
+    <div id="skillsGrid" class="skills-grid"><!-- injected by script.js --></div>
+  </section>
+
+  <!-- ============ 05 JOURNEY ============ -->
+  <section class="section" id="journey">
+    <div class="section-divider">
+      <span class="section-num">05 / JOURNEY</span>
+      <span class="section-line"></span>
+      <span class="section-status">8 MILESTONES</span>
+    </div>
+
+    <div class="section-head reveal-on-scroll">
+      <h2 class="section-heading">THE<br><span class="text-accent">EVOLUTION</span></h2>
+      <p class="section-sub">From cybersecurity fundamentals to full-stack development — the path so far.</p>
+    </div>
+
+    <div id="journeyTrack" class="journey-track"><!-- injected by script.js --></div>
+  </section>
+
+  <!-- ============ 06 SECURITY ============ -->
+  <section class="section" id="security">
+    <div class="section-divider">
+      <span class="section-num">06 / SECURITY</span>
+      <span class="section-line"></span>
+      <span class="section-status">SUBSYSTEM ACTIVE</span>
+    </div>
+
+    <div class="security-grid">
+      <div class="security-text reveal-on-scroll">
+        <h2 class="section-heading">SECURITY<br><span class="text-accent">BACKGROUND</span></h2>
+        <p class="section-sub">Before focusing heavily on web development, I spent significant time exploring cybersecurity through networking, Linux, web security, ethical hacking concepts and hands-on security labs.</p>
+        <p class="section-sub">I'm currently keeping that foundation active while developing my software engineering skills.</p>
+      </div>
+
+      <div class="security-panel reveal-on-scroll">
+        <div class="terminal-head">
+          <span class="terminal-title">SECURITY SUBSYSTEM</span>
+          <span class="terminal-status"><i class="pulse-dot"></i>STATUS: ACTIVE</span>
+        </div>
+        <ul class="security-list">
+          <li><span>NETWORKING</span><span class="badge badge-foundation">FOUNDATION</span></li>
+          <li><span>LINUX</span><span class="badge badge-foundation">FOUNDATION</span></li>
+          <li><span>WEB SECURITY</span><span class="badge badge-foundation">FOUNDATION</span></li>
+          <li><span>OWASP</span><span class="badge badge-explored">EXPLORED</span></li>
+          <li><span>VULNERABILITY ASSESSMENT</span><span class="badge badge-explored">EXPLORED</span></li>
+          <li><span>SECURITY LABS</span><span class="badge badge-foundation">FOUNDATION</span></li>
+          <li><span>TRYHACKME</span><span class="badge badge-explored">PRACTICE</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 CURRENTLY LEARNING ============ -->
+  <section class="section" id="learning">
+    <div class="section-divider">
+      <span class="section-num">07 / SYSTEM UPGRADE</span>
+      <span class="section-line"></span>
+      <span class="section-status">UPGRADE QUEUE</span>
+    </div>
+
+    <div class="section-head reveal-on-scroll">
+      <h2 class="section-heading">SYSTEM<br><span class="text-accent">UPGRADE</span></h2>
+      <p class="section-sub">What I'm actively reviewing, learning and exploring right now.</p>
+    </div>
+
+    <div id="learningQueue" class="learning-queue"><!-- injected by script.js --></div>
+  </section>
+
+  <!-- ============ 08 CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="section-divider">
+      <span class="section-num">08 / CONTACT</span>
+      <span class="section-line"></span>
+      <span class="section-status">CHANNEL OPEN</span>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-left reveal-on-scroll">
+        <h2 class="section-heading">ESTABLISH<br><span class="text-accent">CONNECTION</span></h2>
+        <p class="section-sub">Have an idea worth building? I'm open to interesting projects, collaboration and opportunities to build useful products.</p>
+
+        <div class="contact-node">
+          <span class="contact-node-label">CONTACT NODE</span>
+          <a href="mailto:ahmadzaid@example.com" data-cursor="hover">ahmadzaid@example.com</a>
+          <a href="https://github.com/AhmadZaid20187" target="_blank" rel="noopener" data-cursor="hover">github.com/AhmadZaid20187</a>
+          <a href="https://linkedin.com/in/zaid20187" target="_blank" rel="noopener" data-cursor="hover">linkedin.com/in/zaid20187</a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal-on-scroll" id="contactForm" novalidate>
+        <div class="form-field">
+          <label for="cf-name">NAME</label>
+          <input type="text" id="cf-name" name="name" autocomplete="name" required>
+          <span class="form-error" id="err-name"></span>
+        </div>
+        <div class="form-field">
+          <label for="cf-email">EMAIL</label>
+          <input type="email" id="cf-email" name="email" autocomplete="email" required>
+          <span class="form-error" id="err-email"></span>
+        </div>
+        <div class="form-field">
+          <label for="cf-message">MESSAGE</label>
+          <textarea id="cf-message" name="message" rows="5" required></textarea>
+          <span class="form-error" id="err-message"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="cfSubmit" data-cursor="hover">
+          <span class="btn-txt">TRANSMIT MESSAGE</span>
+        </button>
+        <p class="form-status" id="cfStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ CASE STUDY MODAL ============ -->
+<div class="modal" id="caseStudyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="Close case study">✕</button>
+    <div id="modalContent" class="modal-content"><!-- injected by script.js --></div>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="footer-name">AHMAD ZAID</span>
+      <span class="footer-tags">BUILDING · LEARNING · SECURING</span>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="https://github.com/AhmadZaid20187" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/zaid20187" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:ahmadzaid@example.com">Email</a>
+    </nav>
+    <div class="footer-status">
+      <span><i class="pulse-dot"></i>SYSTEM STATUS: ONLINE</span>
+      <span>© 2026 AHMAD ZAID</span>
+    </div>
+  </div>
+  <div class="footer-line" aria-hidden="true"></div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
