@@ -27,7 +27,7 @@
       "learned": "Working through Vercel deployment quirks and Next.js public image path conventions, and exploring react-spring for loading-state animation."
     },
     "imageUrl": null,
-    "published": true
+    "published": false
   },
   {
     "id": "job-tracker",
