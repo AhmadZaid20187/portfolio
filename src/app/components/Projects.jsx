@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import Image from 'next/image';
 import SectionHeader from './SectionHeader';
 import projects from '../data/projects';
 
@@ -31,7 +32,7 @@ function useScrollReveal() {
 }
 
 function CaseStudyModal({ project, onClose }) {
-  const cs = project.caseStudy;
+  const cs = project.caseStudy || {};
 
   // Trap focus & close on Escape
   useEffect(() => {
@@ -67,32 +68,44 @@ function CaseStudyModal({ project, onClose }) {
         <h3 className="modal-title" id="modalTitle">{project.title}</h3>
         <div className="modal-sub">{project.subtitle}</div>
 
-        <div className="modal-section">
-          <h4>OVERVIEW</h4>
-          <p>{cs.overview}</p>
-        </div>
-        <div className="modal-section">
-          <h4>PROBLEM</h4>
-          <p>{cs.problem}</p>
-        </div>
-        <div className="modal-section">
-          <h4>SOLUTION</h4>
-          <p>{cs.solution}</p>
-        </div>
-        <div className="modal-section">
-          <h4>FEATURES</h4>
-          <ul>
-            {cs.features.map((f, i) => <li key={i}>{f}</li>)}
-          </ul>
-        </div>
-        <div className="modal-section">
-          <h4>TECHNOLOGY</h4>
-          <p>{cs.technology}</p>
-        </div>
-        <div className="modal-section">
-          <h4>WHAT I LEARNED</h4>
-          <p>{cs.learned}</p>
-        </div>
+        {cs.overview && (
+          <div className="modal-section">
+            <h4>OVERVIEW</h4>
+            <p>{cs.overview}</p>
+          </div>
+        )}
+        {cs.problem && (
+          <div className="modal-section">
+            <h4>PROBLEM</h4>
+            <p>{cs.problem}</p>
+          </div>
+        )}
+        {cs.solution && (
+          <div className="modal-section">
+            <h4>SOLUTION</h4>
+            <p>{cs.solution}</p>
+          </div>
+        )}
+        {cs.features?.length > 0 && (
+          <div className="modal-section">
+            <h4>FEATURES</h4>
+            <ul>
+              {cs.features.map((f, i) => <li key={i}>{f}</li>)}
+            </ul>
+          </div>
+        )}
+        {cs.technology && (
+          <div className="modal-section">
+            <h4>TECHNOLOGY</h4>
+            <p>{cs.technology}</p>
+          </div>
+        )}
+        {cs.learned && (
+          <div className="modal-section">
+            <h4>WHAT I LEARNED</h4>
+            <p>{cs.learned}</p>
+          </div>
+        )}
 
         <div className="modal-stack">
           {project.technologies.map((t) => (
@@ -124,8 +137,17 @@ export default function Projects() {
       <div className="projects-list">
         {projects.map((project, i) => (
           <article key={project.id} className="project-item">
-            <div className={`project-visual ${project.visualClass}`}>
-              <span>{project.visualLabel}</span>
+            <div className={`project-visual ${project.visualClass}${project.imageUrl ? ' has-image' : ''}`}>
+              {project.imageUrl ? (
+                <Image
+                  src={project.imageUrl}
+                  alt={`${project.title} screenshot`}
+                  fill
+                  sizes="(max-width: 900px) 100vw, 50vw"
+                />
+              ) : (
+                <span>{project.visualLabel}</span>
+              )}
               <div className="pv-scan" />
             </div>
             <div className="project-info">
