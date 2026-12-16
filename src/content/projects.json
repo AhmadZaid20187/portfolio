@@ -30,6 +30,32 @@
     "published": false
   },
   {
+    "id": "drave-store",
+    "title": "Drave Store",
+    "subtitle": "A luxury clothing website",
+    "description": "Drave offers premium, stylish clothing for trendsetters, combining quality fabrics, modern designs, and elegance to redefine luxury fashion online.",
+    "visualClass": "pv-01",
+    "visualLabel": "DRAVESTORE.APP",
+    "technologies": [
+      "Next.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "BtterAuth"
+    ],
+    "liveUrl": "https://drave-store.vercel.app/",
+    "githubUrl": "https://github.com/AhmadZaid20187/drave-store",
+    "caseStudy": {
+      "overview": "",
+      "problem": "",
+      "solution": "",
+      "features": [],
+      "technology": "",
+      "learned": ""
+    },
+    "imageUrl": "/uploads/drave-store-0ab4b3d9.jpg",
+    "published": true
+  },
+  {
     "id": "job-tracker",
     "title": "Job Application Tracker",
     "subtitle": "Application Management Interface",
@@ -58,32 +84,6 @@
     },
     "imageUrl": null,
     "published": false
-  },
-  {
-    "id": "drave-store",
-    "title": "Drave Store",
-    "subtitle": "A luxury clothing website",
-    "description": "Drave offers premium, stylish clothing for trendsetters, combining quality fabrics, modern designs, and elegance to redefine luxury fashion online.",
-    "visualClass": "pv-01",
-    "visualLabel": "DRAVESTORE.APP",
-    "technologies": [
-      "Next.js",
-      "MongoDB",
-      "Tailwind CSS",
-      "BtterAuth"
-    ],
-    "liveUrl": "https://drave-store.vercel.app/",
-    "githubUrl": "https://github.com/AhmadZaid20187/drave-store",
-    "caseStudy": {
-      "overview": "",
-      "problem": "",
-      "solution": "",
-      "features": [],
-      "technology": "",
-      "learned": ""
-    },
-    "imageUrl": "/uploads/drave-store-0ab4b3d9.jpg",
-    "published": true
   },
   {
     "id": "business-platform",
