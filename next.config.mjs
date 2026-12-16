@@ -1,7 +1,12 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
   reactCompiler: true,
+  experimental: {
+    serverActions: {
+      // Room for a 2 MB project image upload from the admin dashboard.
+      bodySizeLimit: '3mb',
+    },
+  },
 };
 
 export default nextConfig;

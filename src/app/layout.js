@@ -1,13 +1,6 @@
 import { Space_Grotesk, JetBrains_Mono } from 'next/font/google';
 import './globals.css';
 
-import CyberGrid from './components/CyberGrid';
-import Navbar from './components/Navbar';
-import Preloader from './components/Preloader';
-import CustomCursor from './components/CustomCursor';
-import Footer from './components/Footer';
-import GlobalScrollReveal from './components/GlobalScrollReveal';
-
 const spaceGrotesk = Space_Grotesk({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700'],
@@ -63,29 +56,7 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
     >
-      <body>
-        {/* System-level overlays */}
-        <Preloader />
-        <CustomCursor />
-        <CyberGrid />
-
-        {/* Skip navigation */}
-        <a className="skip-link" href="#main">Skip to content</a>
-
-        {/* Navigation */}
-        <Navbar />
-
-        {/* Main content */}
-        <main id="main">
-          {children}
-        </main>
-
-        {/* Footer */}
-        <Footer />
-
-        {/* Global scroll reveal observer */}
-        <GlobalScrollReveal />
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
